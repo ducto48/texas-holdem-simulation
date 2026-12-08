@@ -1,2 +1,2 @@
 # texas-holdem-simulation
-texas holdem simulation in python
+texas holdem simulace v pythonu
